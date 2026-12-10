@@ -29,8 +29,8 @@ My academic background includes an M.Tech from **NIT Warangal** and a B.Tech fro
 
 ## Education
 
-- **M.Tech** — National Institute of Technology, Warangal (2025–2027)
-- **B.Tech** — National Institute of Technology, Raipur (2021–2025)
+- **M.Tech, Chemical Engineering** — National Institute of Technology, Warangal (2025–2027)
+- **B.Tech, Biotechnology** — National Institute of Technology, Raipur (2021–2025)
 
 ## Career Interests
 
