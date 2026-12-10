@@ -1,47 +1,49 @@
 # Hi, I'm Kartheek Annepu 👋
 
-### Data Analyst | Python • SQL • Power BI • Excel
+### Technology & Analytics | Python • SQL • Power BI • Excel • Machine Learning
 
-I am an M.Tech Chemical Engineering postgraduate at **NIT Warangal**, with a B.Tech in Biotechnology from **NIT Raipur**. I enjoy solving business and engineering problems through data analysis, visualization, and structured problem-solving.
+I enjoy using programming, data, databases and analytical tools to solve practical problems. My work and learning interests include data analysis, business intelligence, Python development, SQL, automation and machine learning.
 
-I am building practical skills in data cleaning, exploratory data analysis, SQL querying, dashboard development, and communicating insights clearly.
+My academic background includes an M.Tech from **NIT Warangal** and a B.Tech from **NIT Raipur**. I am focused on building practical, well-documented projects that demonstrate technical problem-solving and clear communication.
 
-## Core Skills
+## Technical Skills
 
-| Area | Skills |
+| Category | Skills |
 |---|---|
-| Programming | Python, SQL, C++ |
-| Data Analysis | Pandas, NumPy, data cleaning, exploratory data analysis |
-| Business Intelligence | Power BI, DAX fundamentals, dashboard design |
+| Programming | Python |
+| Databases | SQL, MySQL, joins, subqueries, CTEs, window functions, relational database design |
+| Data Analysis | Pandas, NumPy, SciPy, data cleaning, data integration, exploratory and statistical analysis |
+| Business Intelligence | Power BI, calculated fields, slicers, drill-downs, dashboard design |
 | Spreadsheets | Microsoft Excel, formulas, PivotTables, charts |
-| Databases | MySQL, joins, aggregations, subqueries, CTEs, window functions |
-| Visualization | Matplotlib |
-| Engineering Tools | COMSOL, Aspen Plus (basic), molecular simulation |
+| Machine Learning | Regression, classification, decision trees, K-means clustering, ANN, CNN, GNN |
+| Visualization & Tools | Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook, MySQL Workbench |
 
-## Featured Data Analytics Projects
+## Featured Projects
 
-| Project | Tools | What it demonstrates |
+| Project | Tools | Focus |
 |---|---|---|
-| [E-commerce Sales Dashboard](https://github.com/AnnepuKartheek/Power-BI-Project) | Power BI, CSV | Sales, profit, category and geographic performance analysis |
-| [Store Annual Data Analysis](https://github.com/AnnepuKartheek/Excel-Project) | Microsoft Excel | Spreadsheet-based sales analysis and reporting |
-| [Pizza Sales SQL Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales) | MySQL | Business questions answered with joins, aggregations and ranking queries |
-| [Python Number Guessing Game](https://github.com/AnnepuKartheek/Mini-Python-Project) | Python | Input validation, functions, loops and exception handling |
+| [E-commerce Sales Analysis](https://github.com/AnnepuKartheek/Power-BI-Project) | Power BI, Python, Pandas | Sales KPIs, category performance, geographic analysis and reproducible exploratory analysis |
+| [Pizza Sales Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales) | MySQL | Relational queries, joins, aggregations, CTEs, ranking and data quality checks |
+| [Store Annual Data Analysis](https://github.com/AnnepuKartheek/Excel-Project) | Microsoft Excel | Spreadsheet-based store sales analysis |
+| [Python Number Guessing Game](https://github.com/AnnepuKartheek/Mini-Python-Project) | Python | Functions, loops, input validation and exception handling |
 
 ## Education
 
-- **M.Tech, Chemical Engineering** — National Institute of Technology, Warangal
-- **B.Tech, Biotechnology** — National Institute of Technology, Raipur
+- **M.Tech** — National Institute of Technology, Warangal (2025–2027)
+- **B.Tech** — National Institute of Technology, Raipur (2021–2025)
 
-## What I'm Working On
+## Career Interests
 
-- Strengthening SQL and Python for analytics workflows
-- Building clear, decision-focused Power BI dashboards
-- Practising data cleaning, KPI development and business storytelling
-- Applying analytical methods to engineering and business datasets
+- Data Analytics, Business Analysis and Business Intelligence
+- Python Programming and Entry-Level Software Development
+- SQL, Database Analysis and Database Development
+- Artificial Intelligence and Machine Learning
+- Operations, Reporting and Business Process Analytics
 
 ## Connect
 
-- GitHub: [@AnnepuKartheek](https://github.com/AnnepuKartheek)
+- [LinkedIn](https://linkedin.com/in/kartheek-annepu)
+- [GitHub](https://github.com/AnnepuKartheek)
 
 ---
-*Open to Data Analyst, Business Analyst and analytics-focused opportunities.*
+*Interested in entry-level and graduate opportunities across technology, analytics and business functions.*
