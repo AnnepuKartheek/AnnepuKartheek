@@ -37,11 +37,14 @@ My academic background includes an **M.Tech in Chemical Engineering from NIT War
 
 ## Career Interests
 
-- Data Analytics, Business Analysis and Business Intelligence
-- Reporting, Operations Analytics and business process analysis
-- SQL, database analysis and data quality
-- Python-based data analysis and automation
-- Applied machine learning and AI analytics
+- Data Analyst and Junior Data Analyst
+- Business Analyst and Product Analyst
+- Business Intelligence (BI) Analyst
+- MIS, Reporting and Dashboard Analyst
+- Operations Analyst and Process Analyst
+- Data Quality Analyst
+- Junior Python / Data Automation Analyst
+- Entry-level Machine Learning and AI Analytics roles
 
 ## Connect
 
