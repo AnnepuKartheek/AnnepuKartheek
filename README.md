@@ -32,8 +32,8 @@ My academic background includes an **M.Tech in Chemical Engineering from NIT War
 
 ## Education
 
-- **M.Tech, Chemical Engineering** — National Institute of Technology, Warangal
-- **B.Tech, Biotechnology** — National Institute of Technology, Raipur
+- **M.Tech, Chemical Engineering** — National Institute of Technology, Warangal | **CGPA: 7.91**
+- **B.Tech, Biotechnology** — National Institute of Technology, Raipur | **CGPA: 8.19**
 
 ## Career Interests
 
