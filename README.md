@@ -17,7 +17,7 @@ My academic background includes an **M.Tech in Chemical Engineering from NIT War
 | Spreadsheets | Microsoft Excel, formulas, PivotTables, charts |
 | Data Visualization | Matplotlib, Seaborn |
 | Statistical & Time-Series Analysis | Statsmodels, ARIMA/ARMA (academic exposure) |
-| Machine Learning | ANN, CNN, GNN (academic exposure) |
+| Machine Learning | scikit-learn, regression, model evaluation, permutation importance; ANN, CNN, GNN (academic exposure) |
 | Working Tools | Jupyter Notebook, MySQL Workbench |
 
 ## Featured Projects
