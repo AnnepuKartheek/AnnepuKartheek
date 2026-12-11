@@ -1,5 +1,7 @@
 # Hi, I'm Kartheek Annepu 👋
 
+[![Power BI/Python checks](https://github.com/AnnepuKartheek/Power-BI-Project/actions/workflows/python-analysis.yml/badge.svg)](https://github.com/AnnepuKartheek/Power-BI-Project/actions/workflows/python-analysis.yml) [![Python project tests](https://github.com/AnnepuKartheek/Mini-Python-Project/actions/workflows/python-tests.yml/badge.svg)](https://github.com/AnnepuKartheek/Mini-Python-Project/actions/workflows/python-tests.yml)
+
 ### Data Analytics & Technology | Python • SQL • Power BI • Excel
 
 I enjoy using data, programming and analytical tools to solve practical problems. My interests include data analysis, business intelligence, Python-based analysis, SQL querying, reporting and machine learning.
@@ -26,7 +28,7 @@ My academic background includes an **M.Tech in Chemical Engineering from NIT War
 |---|---|---|
 | [E-commerce Sales Analysis](https://github.com/AnnepuKartheek/Power-BI-Project) | Power BI, Python, Pandas | Sales KPIs, category performance, geographic analysis, reproducible analysis and CI checks |
 | [Explainable Sales Amount Modeling](https://github.com/AnnepuKartheek/Power-BI-Project) | Python, Pandas, scikit-learn | Regression, baseline comparison and permutation-based feature importance |
-| [Pizza Sales Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales) | MySQL | Relational queries, joins, aggregations, CTEs, ranking and data quality checks |
+| [Pizza Sales Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales) | MySQL | Relational queries, joins, CTEs, window functions, sales trends, weekday order value and data quality checks |
 | [Store Annual Data Analysis](https://github.com/AnnepuKartheek/Excel-Project) | Microsoft Excel | Spreadsheet-based store sales analysis |
 | [Python Number Guessing Game](https://github.com/AnnepuKartheek/Mini-Python-Project) | Python, unittest | Modular logic, input validation and automated unit tests |
 
