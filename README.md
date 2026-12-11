@@ -1,62 +1,75 @@
 # Hi, I'm Kartheek Annepu 👋
 
-[![Power BI/Python checks](https://github.com/AnnepuKartheek/Power-BI-Project/actions/workflows/python-analysis.yml/badge.svg)](https://github.com/AnnepuKartheek/Power-BI-Project/actions/workflows/python-analysis.yml) [![Python project tests](https://github.com/AnnepuKartheek/Mini-Python-Project/actions/workflows/python-tests.yml/badge.svg)](https://github.com/AnnepuKartheek/Mini-Python-Project/actions/workflows/python-tests.yml)
+**Aspiring Data Analyst | Business Analyst | BI Analyst**
 
-### Data Analytics & Technology | Python • SQL • Power BI • Excel
+I use Python, SQL, Excel and Power BI to explore data, answer business questions and communicate findings. My portfolio focuses on practical analysis, relational data, data quality, reporting and reproducible workflows.
 
-I enjoy using data, programming and analytical tools to solve practical problems. My interests include data analysis, business intelligence, Python-based analysis, SQL querying, reporting and machine learning.
+M.Tech in Chemical Engineering at **NIT Warangal** | B.Tech in Biotechnology at **NIT Raipur**
 
-My academic background includes an **M.Tech in Chemical Engineering from NIT Warangal** and a **B.Tech in Biotechnology from NIT Raipur**. I am focused on building practical, well-documented projects that demonstrate analytical thinking and technical problem-solving.
+[![Power BI/Python checks](https://github.com/AnnepuKartheek/Power-BI-Project/actions/workflows/python-analysis.yml/badge.svg)](https://github.com/AnnepuKartheek/Power-BI-Project/actions/workflows/python-analysis.yml)
+[![Python project tests](https://github.com/AnnepuKartheek/Mini-Python-Project/actions/workflows/python-tests.yml/badge.svg)](https://github.com/AnnepuKartheek/Mini-Python-Project/actions/workflows/python-tests.yml)
 
-## Technical Skills
+## Core Skills
 
-| Category | Skills |
+| Area | Tools and concepts |
 |---|---|
 | Programming | Python |
-| Databases | SQL, MySQL, joins, subqueries, CTEs, window functions |
-| Data Analysis | Pandas, NumPy, data cleaning, data integration, exploratory data analysis |
+| SQL & Databases | MySQL, joins, subqueries, CTEs, aggregations, window functions |
+| Data Analysis | Pandas, NumPy, data cleaning, data validation, exploratory analysis |
 | Business Intelligence | Power BI, DAX fundamentals, data modelling, dashboard design |
 | Spreadsheets | Microsoft Excel, formulas, PivotTables, charts |
-| Data Visualization | Matplotlib, Seaborn |
-| Statistical & Time-Series Analysis | Statsmodels, ARIMA/ARMA (academic exposure) |
-| Machine Learning | scikit-learn, regression, model evaluation, permutation importance; ANN, CNN, GNN (academic exposure) |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | scikit-learn, regression, model evaluation, permutation importance |
+| Additional Academic Exposure | Statsmodels, ARIMA/ARMA, ANN, CNN and GNN |
 | Working Tools | Jupyter Notebook, MySQL Workbench |
 
 ## Featured Projects
 
-| Project | Tools | Focus |
-|---|---|---|
-| [E-commerce Sales Analysis](https://github.com/AnnepuKartheek/Power-BI-Project) | Power BI, Python, Pandas | Power BI dashboard preview, Python analysis, customer contribution, profit margins and matching MySQL business queries |
-| [Explainable Sales Amount Modeling](https://github.com/AnnepuKartheek/Power-BI-Project) | Python, Pandas, scikit-learn | Regression, baseline comparison and permutation-based feature importance |
-| [Pizza Sales Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales) | MySQL | Relational queries, joins, CTEs, window functions, hourly/weekday trends, size-level sales and data quality checks |
-| [Store Annual Data Analysis](https://github.com/AnnepuKartheek/Excel-Project) | Microsoft Excel | Spreadsheet-based store sales analysis |
-| [Python Number Guessing Game](https://github.com/AnnepuKartheek/Mini-Python-Project) | Python, unittest | Modular logic, input validation and automated unit tests |
+### 1. [E-commerce Sales Analysis](https://github.com/AnnepuKartheek/Power-BI-Project)
+**Python · SQL · Power BI · Pandas**
+- Analyzed 500 orders and 1,500 transaction-detail records.
+- Built Python workflows for KPI summaries, category and customer performance, monthly trends and data validation.
+- Added MySQL queries for business analysis and reconciliation.
+- Documented verified findings and a four-page Power BI dashboard build guide.
+- Includes automated Python tests and a GitHub Actions workflow.
+- **Project status:** Dashboard preview and build instructions are available; an editable `.pbix` file is not currently included.
+
+### 2. [Pizza Sales Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales)
+**MySQL · Relational Data Modelling**
+- Developed core and advanced sales queries using joins, aggregations, CTEs and window functions.
+- Analyzed product mix, sales by size, monthly trends, hourly performance and average order value.
+- Added database schema definitions, key relationships and data-quality checks.
+- **Project status:** SQL scripts and source dataset are available; query outputs should be generated by running them in MySQL.
+
+### 3. [Excel Store Sales Analysis](https://github.com/AnnepuKartheek/Excel-Project)
+**Microsoft Excel**
+- Spreadsheet-based store sales analysis.
+- Uses Excel to organize, summarize and explore business data.
+
+### 4. [Python Number Guessing Game](https://github.com/AnnepuKartheek/Mini-Python-Project)
+**Python · unittest**
+- Structured a small Python application with input validation and clear game logic.
+- Added automated tests for core behavior and invalid inputs.
+- Includes a GitHub Actions test workflow.
 
 ## Education
 
 - **M.Tech, Chemical Engineering** — National Institute of Technology, Warangal | **CGPA: 7.91**
 - **B.Tech, Biotechnology** — National Institute of Technology, Raipur | **CGPA: 8.19**
 
-## Current Portfolio Focus
-
-- Building reproducible analysis workflows with input validation and automated tests.
-- Translating business questions into SQL queries, Python summaries and dashboard-ready metrics.
-- Documenting metric definitions carefully and avoiding unsupported conclusions.
-
 ## Career Interests
 
-- Data Analyst and Junior Data Analyst
-- Business Analyst and Product Analyst
-- Business Intelligence (BI) Analyst
-- MIS, Reporting and Dashboard Analyst
-- Operations Analyst and Process Analyst
-- Data Quality Analyst
-- Junior Python / Data Automation Analyst
-- Entry-level Machine Learning and AI Analytics roles
+Data Analyst · Business Analyst · BI Analyst · Product Analyst · MIS / Reporting Analyst · Operations Analyst · Data Quality Analyst · Junior Python / Data Automation Analyst
+
+## What I'm Building
+
+- Stronger end-to-end analytics projects connecting SQL, Python and BI reporting.
+- Reliable analysis through validation, clear metric definitions and reproducible code.
+- Business-focused communication that turns analysis into understandable findings.
 
 ## Connect
 
 - [GitHub](https://github.com/AnnepuKartheek)
 
 ---
-*Interested in graduate and entry-level opportunities across analytics and technology.*
+*Open to graduate and entry-level opportunities in data analytics, business analysis and business intelligence.*
