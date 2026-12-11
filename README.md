@@ -26,7 +26,7 @@ My academic background includes an **M.Tech in Chemical Engineering from NIT War
 
 | Project | Tools | Focus |
 |---|---|---|
-| [E-commerce Sales Analysis](https://github.com/AnnepuKartheek/Power-BI-Project) | Power BI, Python, Pandas | Sales KPIs, customer contribution, category/monthly profit margins, geographic analysis and reproducible Python analysis |
+| [E-commerce Sales Analysis](https://github.com/AnnepuKartheek/Power-BI-Project) | Power BI, Python, Pandas | Power BI dashboard preview, Python analysis, customer contribution, profit margins and matching MySQL business queries |
 | [Explainable Sales Amount Modeling](https://github.com/AnnepuKartheek/Power-BI-Project) | Python, Pandas, scikit-learn | Regression, baseline comparison and permutation-based feature importance |
 | [Pizza Sales Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales) | MySQL | Relational queries, joins, CTEs, window functions, hourly/weekday trends, size-level sales and data quality checks |
 | [Store Annual Data Analysis](https://github.com/AnnepuKartheek/Excel-Project) | Microsoft Excel | Spreadsheet-based store sales analysis |
