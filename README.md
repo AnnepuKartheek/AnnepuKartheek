@@ -26,9 +26,9 @@ My academic background includes an **M.Tech in Chemical Engineering from NIT War
 
 | Project | Tools | Focus |
 |---|---|---|
-| [E-commerce Sales Analysis](https://github.com/AnnepuKartheek/Power-BI-Project) | Power BI, Python, Pandas | Sales KPIs, category performance, geographic analysis, reproducible analysis and CI checks |
+| [E-commerce Sales Analysis](https://github.com/AnnepuKartheek/Power-BI-Project) | Power BI, Python, Pandas | Sales KPIs, customer contribution, category/monthly profit margins, geographic analysis and reproducible Python analysis |
 | [Explainable Sales Amount Modeling](https://github.com/AnnepuKartheek/Power-BI-Project) | Python, Pandas, scikit-learn | Regression, baseline comparison and permutation-based feature importance |
-| [Pizza Sales Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales) | MySQL | Relational queries, joins, CTEs, window functions, sales trends, weekday order value and data quality checks |
+| [Pizza Sales Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales) | MySQL | Relational queries, joins, CTEs, window functions, hourly/weekday trends, size-level sales and data quality checks |
 | [Store Annual Data Analysis](https://github.com/AnnepuKartheek/Excel-Project) | Microsoft Excel | Spreadsheet-based store sales analysis |
 | [Python Number Guessing Game](https://github.com/AnnepuKartheek/Mini-Python-Project) | Python, unittest | Modular logic, input validation and automated unit tests |
 
@@ -36,6 +36,12 @@ My academic background includes an **M.Tech in Chemical Engineering from NIT War
 
 - **M.Tech, Chemical Engineering** — National Institute of Technology, Warangal | **CGPA: 7.91**
 - **B.Tech, Biotechnology** — National Institute of Technology, Raipur | **CGPA: 8.19**
+
+## Current Portfolio Focus
+
+- Building reproducible analysis workflows with input validation and automated tests.
+- Translating business questions into SQL queries, Python summaries and dashboard-ready metrics.
+- Documenting metric definitions carefully and avoiding unsupported conclusions.
 
 ## Career Interests
 
