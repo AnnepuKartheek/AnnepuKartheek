@@ -30,9 +30,11 @@ M.Tech in Chemical Engineering at **NIT Warangal** | B.Tech in Biotechnology at 
 - Analyzed 500 orders and 1,500 transaction-detail records.
 - Built Python workflows for KPI summaries, category and customer performance, monthly trends and data validation.
 - Added MySQL queries for business analysis and reconciliation.
-- Documented verified findings and a four-page Power BI dashboard build guide.
+- Documented verified findings, DAX measures, data-model guidance and a Power BI dashboard build guide.
 - Includes automated Python tests and a GitHub Actions workflow.
-- **Project status:** Dashboard preview and build instructions are available; an editable `.pbix` file is not currently included.
+- **Dashboard work:** Prepared a separate three-page editable PBIP source package and a locally modified PBIX draft; neither is currently committed as a validated `.pbix` deliverable in this repository.
+- **Documentation:** [Dashboard changelog](https://github.com/AnnepuKartheek/Power-BI-Project/blob/main/DASHBOARD_CHANGELOG.md) records the changes and outstanding Power BI Desktop checks. [Build guide](https://github.com/AnnepuKartheek/Power-BI-Project/blob/main/POWER_BI_BUILD_GUIDE.md) explains the model, DAX and report design.
+- **Validation:** Python analysis CI passes. The PBIX draft still requires opening, refreshing and visual validation in Power BI Desktop.
 
 ### 2. [Pizza Sales Analysis](https://github.com/AnnepuKartheek/MYSQL-project-on-pizza-sales)
 **MySQL · Relational Data Modelling**
